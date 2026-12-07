@@ -40,22 +40,22 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 
 | Metric | Value |
 |---|---|
-| Total | 61,678 |
-| Day | 20 |
-| Week | 71 |
-| Month | 60 |
-| Year | 3,084 (partial) |
+| Total | 61,685 |
+| Day | 7 |
+| Week | 0 |
+| Month | 67 |
+| Year | 3,091 (partial) |
 
 | Field | Value |
 |---|---|
 | Repository | `N6REJ/BetterBags_Bears_Ultimate` |
 | CurseForge mod id | `1080003` |
 | Update mode | daily |
-| Period | week `2026-W49`, month `Dec 2026`, year `2026` |
+| Period | week `2026-W50`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 47 |
+| Snapshots | 48 |
 | Partial | year |
-| Generated at | `2026-12-06T12:57:26.823Z` |
+| Generated at | `2026-12-07T14:47:21.857Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/BetterBags_Bears_Ultimate/main/stats/downloads.json)
 
