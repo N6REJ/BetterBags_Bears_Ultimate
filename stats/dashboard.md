@@ -55,7 +55,7 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Window | 365 days |
 | Snapshots | 56 |
 | Partial | day, year |
-| Generated at | `2026-12-16T00:04:28.668Z` |
+| Generated at | `2026-12-16T15:08:08.767Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/BetterBags_Bears_Ultimate/main/stats/downloads.json)
 
