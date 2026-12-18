@@ -40,11 +40,11 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 
 | Metric | Value |
 |---|---|
-| Total | 61,735 |
-| Day | 8 |
-| Week | 12 |
-| Month | 117 |
-| Year | 3,141 (partial) |
+| Total | 61,739 |
+| Day | 4 |
+| Week | 16 |
+| Month | 121 |
+| Year | 3,145 (partial) |
 
 | Field | Value |
 |---|---|
@@ -53,9 +53,9 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Update mode | daily |
 | Period | week `2026-W51`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 57 |
+| Snapshots | 58 |
 | Partial | year |
-| Generated at | `2026-12-17T10:48:53.062Z` |
+| Generated at | `2026-12-18T10:22:39.339Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/BetterBags_Bears_Ultimate/main/stats/downloads.json)
 
