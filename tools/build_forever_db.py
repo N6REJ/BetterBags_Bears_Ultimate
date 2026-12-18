@@ -105,7 +105,8 @@ def main():
     categories["Vials"] = filter_items(lambda i: i["class"] == "7" and i["subclass"] == "11" and "vial" in i["name"].lower() and not_excluded(i["name"]))
     categories["Dyes"] = filter_items(lambda i: i["class"] == "7" and i["subclass"] == "11" and "dye" in i["name"].lower() and not_excluded(i["name"]))
     categories["Pots"] = filter_items(lambda i: i["class"] == "0" and ("healing potion" in i["name"].lower() or "mana potion" in i["name"].lower() or "rage potion" in i["name"].lower()) and not_excluded(i["name"]))
-    categories["Food"] = filter_items(lambda i: i["class"] == "0" and i["subclass"] == "5" and not_excluded(i["name"]))
+    EXTRA_FOOD_IDS = {"274935"}  # Tessa's Tonic (consumable subclass but functions as food)
+    categories["Food"] = filter_items(lambda i: (i["class"] == "0" and i["subclass"] == "5" and not_excluded(i["name"])) or i["id"] in EXTRA_FOOD_IDS)
     categories["Buffs"] = filter_items(lambda i: i["class"] == "0" and i["subclass"] == "4" and not_excluded(i["name"]))
     categories["Armor kits"] = filter_items(lambda i: i["class"] == "0" and i["subclass"] == "6" and "armor kit" in i["name"].lower())
 

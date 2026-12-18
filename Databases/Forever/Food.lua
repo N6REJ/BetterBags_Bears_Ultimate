@@ -304,6 +304,7 @@ local db = {
         267474, -- Galeswept Forestshroom
         268912, -- Expiring Crab Cake
         268913, -- Expiring Crocolisk Steak
+        274935, -- Tessa's Tonic
         274971, -- Briny Seafood Stew
         274976, -- Plain Ol' Paletusk
         278117, -- Hard Boiled Eggs
