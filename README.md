@@ -7,6 +7,7 @@
 
 ![Supports](https://img.shields.io/badge/Supports-Retail%20%26%20Forever-0B68D7)
 [![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1080003-purple)](https://www.curseforge.com/wow/addons/betterbags-bears-ultimate)
+[![requires](https://img.shields.io/badge/Requires-Betterbags-brown)](https://www.curseforge.com/wow/addons/better-bags)
 
 Sorts various stuff into their own categories, Including <b>Reagents</b> starting with <i>Dragonflight.</i>
 This is the ultimate BetterBags addon.  Every profession and other special items like
