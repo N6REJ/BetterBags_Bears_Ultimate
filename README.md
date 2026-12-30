@@ -48,3 +48,9 @@ NOTE:  Raid type "phials" are called <i>flasks</i> in TWW and <i>phials</i> are 
 
 ## Statistics
 ![Alt](https://repobeats.axiom.co/api/embed/babecfa1443e58b3183437dcbdff64466fe5d403.svg "Repobeats analytics image")
+
+## Support
+
+If you enjoy this addon, you can support development with a donation:
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://www.paypal.me/BearLeeAble)
