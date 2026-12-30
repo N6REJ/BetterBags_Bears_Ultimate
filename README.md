@@ -2,12 +2,12 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![Size](https://img.shields.io/github/repo-size/N6REJ/BetterBags_Bears_Ultimate)
-[![Build Curse Release](https://github.com/N6REJ/AdiBags_Bears_Ultimate/actions/workflows/release.yml/badge.svg)](https://github.com/N6REJ/AdiBags_Bears_Ultimate/actions/workflows/release.yml)
-[![GitHub release](https://img.shields.io/github/release/N6REJ/BetterBags_Bears_Ultimate.svg)](https://github.com/N6REJ/BetterBags_Bears_Ultimate/releases/)
+[![Build Curse Release](https://github.com/N6REJ/BetterBags_Bears_Ultimate/actions/workflows/release.yml/badge.svg)](https://github.com/N6REJ/BetterBags_Bears_Ultimate/actions/workflows/release.yml)
+[![GitHub release](https://img.shields.io/github/release/N6REJ/BetterBags_Bears_Ultimate.svg)](https://GitHub.com/N6REJ/BetterBags_Bears_Ultimate/releases/)
 
-![Supports](https://img.shields.io/badge/Supports-Retaill%20%26%20Forever-0B68D7)
-[![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1080003-purple)](https://legacy.curseforge.com/wow/addons/betterbags-bears-ultimate)
-[![requires](https://img.shields.io/badge/Requires-Betterbags-brown)](https://www.curseforge.com/wow/addons/better-bags)
+![Supports](https://img.shields.io/badge/Supports-Retail%20%26%20Forever-0B68D7)
+![12.1.5](https://img.shields.io/badge/Ready_for-12.1.5-darkgreen)
+[![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1080003-purple)](https://www.curseforge.com/wow/addons/betterbags-bears-ultimate)
 
 Sorts various stuff into their own categories, Including <b>Reagents</b> starting with <i>Dragonflight.</i>
 This is the ultimate BetterBags addon.  Every profession and other special items like
