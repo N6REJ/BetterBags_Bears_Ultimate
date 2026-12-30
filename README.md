@@ -6,7 +6,6 @@
 [![GitHub release](https://img.shields.io/github/release/N6REJ/BetterBags_Bears_Ultimate.svg)](https://GitHub.com/N6REJ/BetterBags_Bears_Ultimate/releases/)
 
 ![Supports](https://img.shields.io/badge/Supports-Retail%20%26%20Forever-0B68D7)
-![Ready for](https://img.shields.io/badge/Ready_for-Retail%20%26%20Forever-darkgreen)
 [![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1080003-purple)](https://www.curseforge.com/wow/addons/betterbags-bears-ultimate)
 
 Sorts various stuff into their own categories, Including <b>Reagents</b> starting with <i>Dragonflight.</i>
