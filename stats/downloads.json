@@ -3,47 +3,47 @@
   "owner": "N6REJ",
   "repo": "BetterBags_Bears_Ultimate",
   "visibility": "public",
-  "generatedAt": "2026-12-31T11:57:59.839Z",
+  "generatedAt": "2027-01-01T12:15:35.757Z",
   "stats": {
     "total": 62359,
-    "day": 204,
+    "day": 0,
     "week": 216,
-    "month": 741,
-    "year": 3765
+    "month": 0,
+    "year": 0
   },
   "partial": {
     "day": false,
     "week": false,
     "month": false,
-    "year": true
+    "year": false
   },
   "periods": {
     "day": {
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "label": "2026-12-31"
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "label": "2027-01-01"
     },
     "week": {
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "label": "2026-W53"
+      "label": "2027-W53"
     },
     "month": {
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "label": "Dec 2026"
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "label": "Jan 2027"
     },
     "year": {
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "label": "2026"
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "label": "2027"
     }
   },
   "snapshots": {
     "windowDays": 365,
-    "count": 71,
+    "count": 72,
     "firstDate": "2026-10-20",
-    "lastDate": "2026-12-31",
+    "lastDate": "2027-01-01",
     "series": {
       "2026-10-20": 58594,
       "2026-10-21": 58594,
@@ -115,7 +115,8 @@
       "2026-12-28": 62143,
       "2026-12-29": 62150,
       "2026-12-30": 62155,
-      "2026-12-31": 62359
+      "2026-12-31": 62359,
+      "2027-01-01": 62359
     }
   },
   "profile": {
